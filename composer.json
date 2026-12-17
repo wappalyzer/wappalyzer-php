@@ -1,0 +1,8 @@
+{
+  "name": "wappalyzer/sdk",
+  "description": "Official Wappalyzer API v3 client for PHP",
+  "type": "library",
+  "homepage": "https://www.wappalyzer.com/docs/api/v3/sdks",
+  "require": { "php": ">=8.1", "ext-curl": "*" },
+  "autoload": { "classmap": ["src/Client.php"] }
+}
